@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/FaithNamono/My-portfolio/static/css/main.0ca1a38d.css",
-    "main.js": "/FaithNamono/My-portfolio/static/js/main.2e424ff8.js",
-    "static/js/453.a4bb820e.chunk.js": "/FaithNamono/My-portfolio/static/js/453.a4bb820e.chunk.js",
-    "index.html": "/FaithNamono/My-portfolio/index.html",
-    "main.0ca1a38d.css.map": "/FaithNamono/My-portfolio/static/css/main.0ca1a38d.css.map",
-    "main.2e424ff8.js.map": "/FaithNamono/My-portfolio/static/js/main.2e424ff8.js.map",
-    "453.a4bb820e.chunk.js.map": "/FaithNamono/My-portfolio/static/js/453.a4bb820e.chunk.js.map"
+    "main.css": "/faith-namono/static/css/main.0ca1a38d.css",
+    "main.js": "/faith-namono/static/js/main.53da39de.js",
+    "static/js/453.a4bb820e.chunk.js": "/faith-namono/static/js/453.a4bb820e.chunk.js",
+    "index.html": "/faith-namono/index.html",
+    "main.0ca1a38d.css.map": "/faith-namono/static/css/main.0ca1a38d.css.map",
+    "main.53da39de.js.map": "/faith-namono/static/js/main.53da39de.js.map",
+    "453.a4bb820e.chunk.js.map": "/faith-namono/static/js/453.a4bb820e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0ca1a38d.css",
-    "static/js/main.2e424ff8.js"
+    "static/js/main.53da39de.js"
   ]
 }
