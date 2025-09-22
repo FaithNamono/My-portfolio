@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/faith-namono/static/css/main.0ca1a38d.css",
-    "main.js": "/faith-namono/static/js/main.53da39de.js",
+    "main.js": "/faith-namono/static/js/main.e041041a.js",
     "static/js/453.a4bb820e.chunk.js": "/faith-namono/static/js/453.a4bb820e.chunk.js",
     "index.html": "/faith-namono/index.html",
     "main.0ca1a38d.css.map": "/faith-namono/static/css/main.0ca1a38d.css.map",
-    "main.53da39de.js.map": "/faith-namono/static/js/main.53da39de.js.map",
+    "main.e041041a.js.map": "/faith-namono/static/js/main.e041041a.js.map",
     "453.a4bb820e.chunk.js.map": "/faith-namono/static/js/453.a4bb820e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0ca1a38d.css",
-    "static/js/main.53da39de.js"
+    "static/js/main.e041041a.js"
   ]
 }
